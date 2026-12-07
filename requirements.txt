@@ -1,0 +1,8 @@
+torch
+torchvision
+segmentation-models-pytorch
+timm
+opencv-python-headless
+numpy
+pillow
+gradio
